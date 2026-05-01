@@ -1,0 +1,39 @@
+name: hager
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  qr_flutter: ^4.1.0  # Added for QR code generation
+  image_picker: ^1.1.2
+  mobile_scanner: ^7.2.0
+  flutter_native_splash: ^2.4.7
+  flutter_screenutil: ^5.9.3
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  google_sign_in: ^6.1.6
+  cloud_firestore: ^6.3.0
+  firebase_messaging: ^16.2.0
+  audioplayers: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/payment/
+    - assets/image/
+    - assets/teamfootball/
+    - assets/studio/
+    - assets/icons/
